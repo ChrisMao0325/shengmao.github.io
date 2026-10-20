@@ -1,7 +1,8 @@
 main:
 
   - title: "Predicting cell-state-specific gene regulation from DNA across species"
-    authors: Hanqing Liu, <strong>Sheng Mao</strong>, Tristan Gallent, Yishuang Chen, Zhiwen Yan, Ian Vogel, Lisa Traunmuller, Ruochi Zhang, Jason D. Buenrostro, Jingtian Zhou, Michael E. Greenberg
+    authors: Hanqing Liu<sup>†</sup>, <strong>Sheng Mao<sup>†</sup></strong>, Tristan Gallent, Yishuang Chen, Zhiwen Yan, Ian Vogel, Lisa Traunmuller, Ruochi Zhang, Jason D. Buenrostro, Jingtian Zhou, Michael E. Greenberg
+    others: "<span><sup>†</sup> Equal contribution.</span>"
     conference: bioRxiv, 2026.
     pdf: https://www.biorxiv.org/content/10.64898/2026.10.19.760026v1
     image: ./assets/img/Cells Composing a Genomic Score.png
