@@ -5,7 +5,7 @@ layout: homepage
 
 ## About Me
 
-Driven by a fascination for how computational models can reveal and even engineer the rules of gene regulation in different cell types. I am currently an undergraduate research fellow at the Arc Institute, working at the interface of deep learning and regulatory genomics, advised by Dr. Jingtian Zhou. Previously, I have been fortunate to conduct research with Prof. Jian Yang and Prof. Jianyang Zeng @ Westlake University, and Prof. Ayshwarya Subramanian @ Cornell University.
+Driven by a fascination for how computational models can reveal and even engineer the rules of gene regulation in different cell types. I am currently a Ph.D. student in Biology at Stanford University, working at the interface of deep learning and regulatory genomics with Dr. Jingtian Zhou at the Arc Institute. Previously, I have been fortunate to conduct research with Prof. Jian Yang and Prof. Jianyang Zeng @ Westlake University, and Prof. Ayshwarya Subramanian @ Cornell University.
 
 ## Research Interests
 
