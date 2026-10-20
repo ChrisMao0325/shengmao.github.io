@@ -5,7 +5,7 @@ layout: homepage
 
 ## About Me
 
-Driven by a fascination for how computational models can reveal and even engineer the rules of gene regulation in different cell types. I am currently a Ph.D. student in Biology at Stanford University, working at the interface of deep learning and regulatory genomics with Dr. Jingtian Zhou at the Arc Institute. Previously, I have been fortunate to conduct research with Prof. Jian Yang and Prof. Jianyang Zeng @ Westlake University, and Prof. Ayshwarya Subramanian @ Cornell University.
+Driven by a fascination for how computational models can reveal and engineer the rules of gene regulation across cell types, I am currently a Ph.D. student in Biology at Stanford University and am rotating in Prof. Jonathan Pritchard’s lab. My research lies at the intersection of deep learning and regulatory genomics. Previously, I worked with Dr. Jingtian Zhou at the Arc Institute, Prof. Jian Yang and Prof. Jianyang Zeng at Westlake University, and Prof. Ayshwarya Subramanian at Cornell University. Feel free to reach out—I’m always happy to discuss ideas and explore collaborations!
 
 ## Research Interests
 
