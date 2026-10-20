@@ -26,6 +26,8 @@ Driven by a fascination for how computational models can reveal and even enginee
 
 
 ## News
+- **[Oct. 2026]** *Bolero*, a sequence-to-function model for predicting cell-state-specific gene regulation from DNA across species, is released on **bioRxiv**.
+- **[Sep. 2026]** Started my Ph.D. in Biology at **Stanford University**.
 - **[Nov. 2025]** *SpaTranslator*, a spatial multi-omics generative model, is released on **bioRxiv**.
 - **[Sep. 2025]** Join the **Arc Institute** as an Undergraduate Research Fellow.
 - **[Aug. 2025]** *STARNet*, a framework for spatial gene regulatory networks, is posted to **bioRxiv**.

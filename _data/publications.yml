@@ -1,15 +1,7 @@
 main:
 
-  - title: "SpaTranslator: A Deep Generative Framework for Universal Spatial Multi-omics Cross-Modality Translation"
-    authors: Hongyu Dong<sup>†</sup>, <strong>Sheng Mao<sup>†</sup></strong>, Tian Tian, Lihua Zhang, Juanshu Wu, Shichen Zhang, Peng Jiang, Danqing Yin, Yukuan Liu, Jun Xia, Xudong Xing, Peizhuo Wang, Han Li
-    conference: bioRxiv, Under Review in Nature Research Journal, 2025.
-    pdf: https://www.biorxiv.org/content/10.1101/2025.11.15.688644v1
-    code: https://github.com/donghongyu2020/SpaTranslator
-    image: ./assets/img/Gemini_Generated_Image_21ne6u21ne6u21ne.png
-
-  - title: "STARNet Enables Spatially Resolved Inference of Gene Regulatory Networks from Spatial Multi-omics Data"
-    authors: Lei Hu, Shichen Zhang, Xuting Zhang, Yihai Luo, Haoteng Gu, Peng Liu, <strong>Sheng Mao</strong>, Li Chen, Yuhao Xia, Minghao Yang, Sai Zhang, Yaosen Min, Han Li, Peizhuo Wang, Hongtao Yu, Jianyang Zeng
-    conference: bioRxiv, Under Review in Nature Research Journal, 2025.
-    pdf: https://www.biorxiv.org/content/10.1101/2025.08.21.671434v1
-    code: https://github.com/DBinary/STARNet_tutorials
-    image: ./assets/img/Gemini_Generated_Image_jxtkzjxtkzjxtkzj.png
+  - title: "Predicting cell-state-specific gene regulation from DNA across species"
+    authors: Hanqing Liu, <strong>Sheng Mao</strong>, Tristan Gallent, Yishuang Chen, Zhiwen Yan, Ian Vogel, Lisa Traunmuller, Ruochi Zhang, Jason D. Buenrostro, Jingtian Zhou, Michael E. Greenberg
+    conference: bioRxiv, 2026.
+    pdf: https://www.biorxiv.org/content/10.64898/2026.10.19.760026v1
+    image: ./assets/img/Cells Composing a Genomic Score.png
